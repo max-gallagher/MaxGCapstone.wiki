@@ -1,3 +1,3 @@
-# Homew
+# Home
 
-[[Current Ideas]]
+### [[Current Ideas]]
