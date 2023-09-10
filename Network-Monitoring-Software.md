@@ -1,0 +1,1 @@
+### WARNING: THIS IDEA IS NOT AS FLESHED OUT AS PASSWORD MANAGER AT THE MOMENT (I have had a hard time coming up with 2 realistic ideas)
