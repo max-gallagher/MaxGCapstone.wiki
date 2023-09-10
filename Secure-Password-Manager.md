@@ -16,10 +16,11 @@ This project would consist of me making/designing a password manager application
 
 - Password Management 
 
+- Automatic password resets
+
 - Easy to understand GUI
 
 - Potential Web Application??
 
-- Automatic password resets??
 
 
