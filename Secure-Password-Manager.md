@@ -8,4 +8,18 @@ This project would consist of me making/designing a password manager application
 
    My interest in this project stems from two different things, first of which is that I have witnessed people in my life deal with the repercussions of not having strong passwords so many times over the past few years that I wanted to really delve deep into the solutions that exist as it is one of the most common types of cyber attacks in the world. The other end is that I feel like learning how to create something like a password manager is a project that will help me make use of many different things that I have learned over the past 3 years taking classes here at Champlain and use them to make a service that could be used in the real world and act as important experience for jobs after I graduate. 
 
+## What I want to include
+
+- Password Generation
+
+- Password Encryption
+
+- Password Management 
+
+- Easy to understand GUI
+
+- Potential Web Application??
+
+- Automatic password resets??
+
 
