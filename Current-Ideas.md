@@ -2,4 +2,3 @@
 
 [[Network Monitoring Software]]
 
-[[Ransomware Detection and Response Software/Guide]]
