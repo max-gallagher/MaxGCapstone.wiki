@@ -11,8 +11,10 @@
 
 ### Password Auto-Fill
 
+Ideally this would be done through a web app that will allow your passwords to auto fill into your browser
 
 ### Password Generation
+
 
 ## Storage
 
