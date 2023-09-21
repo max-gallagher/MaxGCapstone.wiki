@@ -1,5 +1,5 @@
 # Abstract
-This project's goal is to create a "secure" password manager, this means that I would be creating a program that will generate, encrypt, and store all of a users passwords and allow for them to be directly inserted into a website making use of a webapp. 
+This project's goal is to create a "secure" password manager, this means that I would be creating a program that will generate, encrypt, and store all of a users passwords and allow for them to be directly inserted into a website making use of a webapp. This project will use a user-friendly design. It will feature strong encryption, multiple authentication methods, password generation, secure storage, and real-time security checks. By emphasizing user education and potential open-source contributions, this project plans to enhance digital security and make keeping your passwords save easier.
 
 
 # Problem 
