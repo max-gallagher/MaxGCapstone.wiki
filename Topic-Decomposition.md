@@ -7,6 +7,10 @@
 
 # Outline
 
+## Accessibility
+
+## Audience: Non-Technical
+
 ## Features
 
 ### Password Auto-Fill
