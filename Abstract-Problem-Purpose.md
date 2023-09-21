@@ -1,5 +1,5 @@
 # Abstract
-This project's goal is to create 
+This project's goal is to create a "secure" password manager, this means that I would be creating a program that will generate, encrypt, and store all of a users passwords and allow for them to be directly inserted into a website making use of a webapp. 
 
 
 # Problem 
