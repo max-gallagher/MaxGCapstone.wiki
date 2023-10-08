@@ -32,5 +32,23 @@ This project would consist of me making/designing a password manager application
 
 ## References
 
+https://aws.amazon.com/rds/
 
+https://pythonbasics.org/tkinter/#:~:text=Tkinter%20is%20a%20graphical%20user,Windows%20and%20Mac%20OS%20X.
+
+https://realpython.com/python-gui-tkinter/
+
+https://build-system.fman.io/pyqt5-tutorial
+
+https://www.pythonguis.com/pyqt5-tutorial/
+
+https://www.techtarget.com/searchsecurity/definition/Advanced-Encryption-Standard#:~:text=The%20Advanced%20Encryption%20Standard%20(AES)%20is%20a%20symmetric%20block%20cipher,cybersecurity%20and%20electronic%20data%20protection.
+
+https://medium.com/coinmonks/very-basic-intro-to-aes-256-cipher-a60104847776#:~:text=AES%20stands%20for%20%E2%80%9CAdvanced%20Encryption,holder%20can%20decrypt%20the%20message.
+
+https://onboardbase.com/blog/aes-encryption-decryption/
+
+https://cryptobook.nakov.com/symmetric-key-ciphers/aes-encrypt-decrypt-examples
+
+https://www.kipi.bi/post/hosting-python-scripts-on-aws-ec2
 
