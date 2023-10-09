@@ -18,3 +18,6 @@
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/6982d09c-ea5e-4a61-9945-684fbcbb8811)
 
+## User Accounts + Login
+
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/8ae20c7f-456c-44ad-b1cc-caf23b683bde)
