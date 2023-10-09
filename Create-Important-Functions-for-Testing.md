@@ -10,6 +10,12 @@
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/ae9aafd2-4bf9-40fd-ae37-6427b8a56bcf)
 
+### JSON File
+
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/c355e016-d60d-4e12-bdc2-64313b2bbfee)
+
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/82662bab-f306-4fd6-863d-1f04ab6868d9)
+
 ## Password List Display
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/bfa7958c-4cbb-494e-a255-be0ddfdf2832)
