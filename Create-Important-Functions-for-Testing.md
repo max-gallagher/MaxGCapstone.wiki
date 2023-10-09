@@ -10,7 +10,7 @@
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/ae9aafd2-4bf9-40fd-ae37-6427b8a56bcf)
 
-### JSON File
+### Saving and Loading the JSON File
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/c355e016-d60d-4e12-bdc2-64313b2bbfee)
 
@@ -25,5 +25,7 @@
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/6982d09c-ea5e-4a61-9945-684fbcbb8811)
 
 ## User Accounts + Login
+
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/ad5101be-5a6e-4911-a4aa-7af88a478c58)
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/8ae20c7f-456c-44ad-b1cc-caf23b683bde)
