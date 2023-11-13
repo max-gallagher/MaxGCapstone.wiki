@@ -4,5 +4,3 @@
 
 [[Create Simple U.I]]
 
-[[Cloud Research]]
-
