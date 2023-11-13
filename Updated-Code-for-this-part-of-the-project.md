@@ -3,21 +3,21 @@ Main Application Window (`PasswordManager`):
 
 The `PasswordManager` class defines the main window of the application. It sets the window title, size, and initializes the login widget (`LoginWidget`) as the initial central widget. The main window serves as the entry point for the Password Manager application.
 
-   class PasswordManager(QMainWindow):
+>    class PasswordManager(QMainWindow):
 
-       def __init__(self):
+>        def __init__(self):
 
-           super().__init__()
+>            super().__init__()
 
-           self.setWindowTitle("Password Manager")
+>            self.setWindowTitle("Password Manager")
 
-           self.setGeometry(100, 100, 600, 400)
+>            self.setGeometry(100, 100, 600, 400)
 
-           # Set the login widget as the initial central widget
+>            # Set the login widget as the initial central widget
 
-           self.login_widget = LoginWidget(self)
+>            self.login_widget = LoginWidget(self)
 
-           self.setCentralWidget(self.login_widget)
+>            self.setCentralWidget(self.login_widget)
 
 
 User Login Widget (`LoginWidget`):
