@@ -1,5 +1,4 @@
-
-    # Function to derive a key from the master password
+# Function to derive a key from the master password
     def _derive_key(self, password):
         salt = b'some_random_salt'
         kdf = PBKDF2HMAC(
