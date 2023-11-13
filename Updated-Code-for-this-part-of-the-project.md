@@ -1,4 +1,4 @@
-Main Application Window (`PasswordManager`):
+Main Application Window (PasswordManager):
 --------------------------------------------
 
 The `PasswordManager` class defines the main window of the application. It sets the window title, size, and initializes the login widget (`LoginWidget`) as the initial central widget. The main window serves as the entry point for the Password Manager application.
@@ -23,7 +23,7 @@ class PasswordManager(QMainWindow):
         self.setCentralWidget(self.login_widget)
 ```
 
-User Login Widget (`LoginWidget`):
+User Login Widget (LoginWidget):
 ----------------------------------
 
 The `LoginWidget` class handles user authentication. It includes input fields for the username and password, as well as a login button. Upon clicking the login button, the program checks the provided credentials against a predefined user database (`user_exists` function). If the login is successful, the user is prompted to enter a master password. Upon entering the master password, the application transitions to the password management widget (`PasswordManagerWidget`).
@@ -88,7 +88,7 @@ class LoginWidget(QWidget):
             QMessageBox.warning(self, "Login Failed", "Invalid username or password. Please try again.")
 ```
 
-Password Management Widget (`PasswordManagerWidget`):
+Password Management Widget (PasswordManagerWidget):
 -----------------------------------------------------
 
 The `PasswordManagerWidget` class is the core of the Password Manager application. It allows users to generate, save, and manage passwords. The widget includes input fields for website, username, password length, and generated passwords. Additionally, it features buttons for password generation, saving passwords, and toggling the visibility of stored passwords.
