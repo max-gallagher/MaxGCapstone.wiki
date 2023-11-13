@@ -1,21 +1,21 @@
-### All imports
+### All Imports
 
-import sys
-import os
-import json
-import random
-import string
-import datetime
-import base64
-import re
-import cryptography
-import binascii  # Add this import statement
-from cryptography.hazmat.backends import default_backend
-from cryptography.hazmat.primitives import hashes
-from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes  
-from PyQt5.QtWidgets import QApplication, QMainWindow, QWidget, QVBoxLayout, QLabel, QLineEdit, QPushButton, \
-    QTextEdit, QListWidget, QMessageBox, QFormLayout, QListWidgetItem, QInputDialog
+    import sys
+    import os
+    import json
+    import random
+    import string
+    import datetime
+    import base64
+    import re
+    import cryptography
+    import binascii  # Add this import statement
+    from cryptography.hazmat.backends import default_backend
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+    from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes  
+    from PyQt5.QtWidgets import QApplication, QMainWindow, QWidget, QVBoxLayout, QLabel, QLineEdit, QPushButton, \
+        QTextEdit, QListWidget, QMessageBox, QFormLayout, QListWidgetItem, QInputDialog
 
 
 # Create the main application window
