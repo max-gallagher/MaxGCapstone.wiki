@@ -1,5 +1,11 @@
 # Amazon S3 Planning and instructions
 
+## Pricing
+
+- Free (for now)
+
+## Setup Instructions
+
 ### 1\. Create an Amazon S3 Bucket:
 
 -   Log in to the [Amazon S3 Console](https://s3.console.aws.amazon.com/).
