@@ -1,44 +1,48 @@
-# Amazon S3 Planning and instructions
+class PasswordManagerWidget(QWidget):
+    # ... (existing code) ...
 
-## Pricing
+    # Function to derive a key from the master password
+    def _derive_key(self, password):
+        salt = b'some_random_salt'
+        kdf = PBKDF2HMAC(
+            algorithm=hashes.SHA256(),
+            iterations=100000,
+            salt=salt,
+            length=32,
+            backend=default_backend()
+        )
+        key = kdf.derive(password.encode())
+        return key
 
-- Free (for now)
+    # Function to encrypt data
+    def _encrypt(self, plaintext, key):
+        nonce = os.urandom(16)  # Generate a new nonce for each encryption
+        cipher = Cipher(algorithms.AES(key), modes.GCM(nonce), backend=default_backend())
+        encryptor = cipher.encryptor()
+        ciphertext = encryptor.update(plaintext.encode()) + encryptor.finalize()
+        return base64.urlsafe_b64encode(nonce + encryptor.tag + ciphertext).decode()
 
-## Setup Instructions
+    # Function to decrypt data
+    def _decrypt(self, ciphertext, key):
+        try:
+            data = base64.urlsafe_b64decode(ciphertext)
+            nonce = data[:16]
+            tag = data[16:32]  # Extract the authentication tag
 
-### 1\. Create an Amazon S3 Bucket:
+            if len(tag) < 16:
+                raise ValueError("Authentication tag must be 16 bytes or longer.")
 
--   Log in to the [Amazon S3 Console](https://s3.console.aws.amazon.com/).
--   Click on "Create bucket."
--   Set bucket name, select a region, and configure other settings as needed.
--   Click through the wizard to create the bucket.
-
-### 2\. Configure Bucket Permissions:
-
--   In the S3 Console, select your bucket.
--   Go to the "Permissions" tab.
--   Set up the necessary permissions. Grant read and write permissions to your application. this is done through a bucket policy or by configuring access control lists.
-
-### 3\. Access Keys for Your Application:
-
--   Create an IAM (Identity and Access Management) user in the AWS Console.
--   Attach a policy to the user that grants the necessary permissions for accessing the S3 bucket.
--   Note the access key ID and secret access key for the IAM user.
-
-### 4\. Modify Your Password Manager Code:
-
--   Update your password manager code to use the AWS SDK for Python (Boto3). Install boto3 `pip install boto3`.
--   Use the SDK to interact with your S3 bucket. For example, you'll use it to upload and download your encrypted password file.
--   Replace the local file operations in your code with the corresponding S3 operations.
-
-
-
-
-
-
-
-
-
-
-
-
+            cipher = Cipher(algorithms.AES(key[:32]), modes.GCM(nonce, tag))
+            decryptor = cipher.decryptor()
+            plaintext = decryptor.update(data[32:])
+            plaintext += decryptor.finalize()
+            return plaintext.decode()
+        except binascii.Error as e:
+            print(f"Error decoding base64: {e}")
+            return ""
+        except cryptography.exceptions.InvalidTag:
+            print("Authentication tag verification failed. The provided tag is incorrect.")
+            return ""
+        except ValueError as ve:
+            print(f"ValueError: {ve}")
+            return ""
