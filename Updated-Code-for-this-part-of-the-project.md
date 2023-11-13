@@ -19,13 +19,13 @@
 
 
 # Create the main application window
-class PasswordManager(QMainWindow):
-    def __init__(self):
-        super().__init__()
-
-        self.setWindowTitle("Password Manager")
-        self.setGeometry(100, 100, 600, 400)
-
+    class PasswordManager(QMainWindow):
+        def __init__(self):
+            super().__init__()
+    
+            self.setWindowTitle("Password Manager")
+            self.setGeometry(100, 100, 600, 400)
+    
         # Set the login widget as the initial central widget
         self.login_widget = LoginWidget(self)
         self.setCentralWidget(self.login_widget)
