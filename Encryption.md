@@ -1,5 +1,3 @@
-class PasswordManagerWidget(QWidget):
-    # ... (existing code) ...
 
     # Function to derive a key from the master password
     def _derive_key(self, password):
