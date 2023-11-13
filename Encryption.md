@@ -1,4 +1,4 @@
-# Function to derive a key from the master password
+### Function to derive a key from the master password
     def _derive_key(self, password):
         salt = b'some_random_salt'
         kdf = PBKDF2HMAC(
@@ -11,7 +11,7 @@
         key = kdf.derive(password.encode())
         return key
 
-    # Function to encrypt data
+### Function to encrypt data
     def _encrypt(self, plaintext, key):
         nonce = os.urandom(16)  # Generate a new nonce for each encryption
         cipher = Cipher(algorithms.AES(key), modes.GCM(nonce), backend=default_backend())
@@ -19,7 +19,7 @@
         ciphertext = encryptor.update(plaintext.encode()) + encryptor.finalize()
         return base64.urlsafe_b64encode(nonce + encryptor.tag + ciphertext).decode()
 
-    # Function to decrypt data
+### Function to decrypt data
     def _decrypt(self, ciphertext, key):
         try:
             data = base64.urlsafe_b64decode(ciphertext)
