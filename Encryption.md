@@ -27,7 +27,7 @@
 
 ### 4\. Modify Your Password Manager Code:
 
--   Update your password manager code to use the AWS SDK for Python (Boto3). Install it if you haven't already: `pip install boto3`.
+-   Update your password manager code to use the AWS SDK for Python (Boto3). Install boto3 `pip install boto3`.
 -   Use the SDK to interact with your S3 bucket. For example, you'll use it to upload and download your encrypted password file.
 -   Replace the local file operations in your code with the corresponding S3 operations.
 
