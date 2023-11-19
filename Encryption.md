@@ -1,3 +1,35 @@
+# Encryption Implementation
+
+Encryption Implementation Overview:
+-----------------------------------
+
+### 1\. Key Derivation:
+
+-   The `_derive_key` function utilizes the PBKDF2-HMAC-SHA256 algorithm for key derivation.
+-   It takes the user's master password and a randomly generated salt to derive a secure encryption key.
+-   Parameters like the number of iterations (100,000) and key length (32 bytes) are chosen for security reasons.
+
+### 2\. Encryption:
+
+-   The `_encrypt` function employs AES-GCM for authenticated encryption.
+-   A 16-byte nonce is generated using `os.urandom(16)` for each encryption operation.
+-   The plaintext is encrypted using the derived key, and the resulting ciphertext, along with the nonce and authentication tag, is Base64 encoded.
+
+### 3\. Decryption:
+
+-   The `_decrypt` function reverses the encryption process.
+-   It decodes the Base64 string to obtain the nonce, authentication tag, and ciphertext.
+-   Using these components and the derived key, it decrypts the ciphertext to obtain the original plaintext.
+
+### 4\. Integration in Password Manager:
+
+-   Password entries are encrypted before storage in the JSON file using the `_encrypt` function.
+-   During loading, the program decrypts the stored entries using the user's master password and the `_decrypt` function.
+-   This ensures that only users with the correct master password can access the stored passwords.
+
+
+# Functions made
+
 ### Function to derive a key from the master password
     def _derive_key(self, password):
         salt = b'some_random_salt'
