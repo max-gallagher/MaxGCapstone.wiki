@@ -7,4 +7,4 @@ This project aims to develop a highly accessible and secure password manager, ca
 
 
 # Purpose
- The purpose of this project is to make a program that will do all of the hard part of maintaining "secure" passwords for you. It will make, manage, and protect your passwords so that you don't need to.  
+The purpose of this project is to develop an accessible and secure password management solution, leveraging strong encryption and cloud-based storage through Amazon Cloud Services. With a design that is focused on accessibility, the goal is to allow for individuals of varying technical skill levels to manage and access their passwords across multiple devices in a secure way. This initiative aims to bridge accessibility gaps in existing password management tools, enhancing digital security and simplifying the process of protecting  sensitive information for users with diverse technological backgrounds.
