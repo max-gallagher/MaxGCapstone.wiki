@@ -3,7 +3,7 @@ This project aims to develop a highly accessible and secure password manager, ca
 
 
 # Problem 
- One of the most common ways to get hacked is for someone to get your password through either guessing or finding it somewhere online and it can be difficult to maintain secure passwords while still having it be reasonable to be able to remember them when you need to login to something.
+ One of the most common ways to get hacked is for someone to get your password through either guessing or finding it somewhere online and it can be difficult to maintain secure passwords while still having it be reasonable to be able to remember them when you need to login to something. Existing password managers may lack the necessary features to accommodate users with low technical literacy, potentially leading to compromised security practices. Moreover, the absence of a seamless cloud-based solution restricts users from accessing their credentials across different platforms, limiting the flexibility and convenience of password management.
 
 
 # Purpose
