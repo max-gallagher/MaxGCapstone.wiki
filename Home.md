@@ -1,4 +1,5 @@
-# Cyber Security and Computer Networking Capstone: Cloud Based Password Manager
+# Cyber Security and Computer Networking Capstone: Cloud-Based Password Manager with Advanced Security Features
+
 
 
 [[Topic Decomposition]]
