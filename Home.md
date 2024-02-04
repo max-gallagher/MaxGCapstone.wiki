@@ -15,6 +15,7 @@
 [Demonstration Video](https://drive.google.com/file/d/1nu_mZQ_Ylo5tLg1PPRCVVSiY3gqs1J8C/view)
 
 ### Semester 2
+[[ Weekly Reflections ]]
 
 [[ Sprint 1 ]]
 
