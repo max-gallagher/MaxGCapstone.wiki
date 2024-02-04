@@ -1,0 +1,8 @@
+Summary: This week has 2 goals, figure out what python library I was going to use in order access AWS from my program and figure out how it works. The python library I ended up deciding to use was boto3 which allows a program to interact with files in an AWS Server which in this case is being used for reading and writing files stored within my S3 bucket. In order to figure out how this works I created a test bucket and stored a single text file in it and created a program that is able to read that file in order to teach myself how it works.
+
+
+Issues: The main issue that I encountered this week is that in order to allow my program to access my S3 bucket I had to create an IAM user in AWS and sign into its credentials or else the python program would not be able to have access, this is an issue because when it comes to program that has plans to be distributed you do not want to give all users equal access. My current solution is creating a user with minimal permissions to use specifically for the program but as things are now there are still issues with that.
+
+Skills acquired: I learned how to use boto3 to access an AWS server through python as well as learned basics to AWS CLI in order to be able to be logged in to access AWS.
+
+Thoughts/ideas: The first thing that I have to put here is that I need to find a better solution to the credentials issue which has now moved up to one of my top priorities for next week. The second thing that I have had to think about is how I am going to implement this into my main program now that I have properly made a test program to figure out the basics of the library. 
