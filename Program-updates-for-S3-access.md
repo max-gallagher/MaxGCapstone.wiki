@@ -9,8 +9,8 @@ The following changes were made to the existing codebase:
 1. **Added Boto3 Dependency**: Installed the Boto3 library, which allows Python developers to interact with Amazon Web Services (AWS) services programmatically.
 
 ``` import boto3
-s3 = boto3.client('s3') ```
-
+s3 = boto3.client('s3') 
+```
 2. **AWS Configuration**:
    - No hard-coded AWS credentials were added to the codebase. Instead, the default credential provider chain provided by Boto3 was used. This chain attempts to retrieve AWS credentials from environment variables, AWS credentials files, or IAM roles associated with EC2 instances.
    
