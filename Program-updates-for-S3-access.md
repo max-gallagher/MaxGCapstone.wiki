@@ -18,7 +18,13 @@ s3 = boto3.client('s3')
 3. **Updated Code for S3 Integration**:
    - Replaced file I/O operations with S3 operations for reading and writing user credentials and passwords.
    - Used the Boto3 client for S3 to interact with the S3 bucket.
-   
+ ```
+obj = s3.get_object(Bucket='your-bucket-name', Key=f"{self.username}_passwords.json")
+obj = s3.get_object(Bucket='your-bucket-name', Key="users.json")
+users = json.loads(obj['Body'].read().decode('utf-8'))
+encrypted_passwords = json.loads(obj['Body'].read().decode('utf-8'))
+```
+
 4. **Integration Points**:
    - Integrated S3 operations for loading and saving user passwords and credentials in the `PasswordManagerWidget` class.
    - Updated the `user_exists` function to retrieve user credentials from an S3 file instead of a local file.
