@@ -5,6 +5,9 @@
 -   Set bucket name, select a region, and configure other settings as needed.
 -   Click through the wizard to create the bucket.
 
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/86685c92-52f0-4f8c-b1c7-f52ec741ecc4)
+
+
 ### 2\. Configure Bucket Permissions:
 
 -   In the S3 Console, select your bucket.
@@ -18,6 +21,7 @@
 -   Note the access key ID and secret access key for the IAM user.
 
 
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/286ed943-56e4-4a12-ba3e-08f7da3bc90e)
 
 
 
