@@ -1,4 +1,4 @@
-# Tech Journal: Integrating Amazon S3 for Password Manager
+Integrating Amazon S3 for Password Manager
 
 ## Overview
 This document outlines the changes made to the password manager code to integrate Amazon S3 for storing and retrieving user credentials and passwords securely.
