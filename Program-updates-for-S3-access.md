@@ -16,11 +16,15 @@ s3 = boto3.client('s3')
    - No hard-coded AWS credentials were added to the codebase. Instead, the default credential provider chain provided by Boto3 was used. This chain attempts to retrieve AWS credentials from environment variables, AWS credentials files, or IAM roles associated with EC2 instances.
    
 3. **Updated Code for S3 Integration**:
-   - Replaced file I/O operations with S3 operations for reading and writing user credentials and passwords.
+   - Replaced file input and output with S3 operations for reading and writing user credentials and passwords.
    - Used the Boto3 client for S3 to interact with the S3 bucket.
  ```
 obj = s3.get_object(Bucket='your-bucket-name', Key=f"{self.username}_passwords.json")
 obj = s3.get_object(Bucket='your-bucket-name', Key="users.json")
+
+s3.put_object(Bucket='your-bucket-name', Key=f"{self.username}_passwords.json", Body=json.dumps(encrypted_passwords))
+s3.put_object(Bucket='your-bucket-name', Key=f"{self.username}_credentials.json", Body=json.dumps(credentials))
+
 users = json.loads(obj['Body'].read().decode('utf-8'))
 encrypted_passwords = json.loads(obj['Body'].read().decode('utf-8'))
 ```
