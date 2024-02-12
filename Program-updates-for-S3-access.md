@@ -22,16 +22,24 @@ s3 = boto3.client('s3')
 obj = s3.get_object(Bucket='your-bucket-name', Key=f"{self.username}_passwords.json")
 obj = s3.get_object(Bucket='your-bucket-name', Key="users.json")
 
-s3.put_object(Bucket='your-bucket-name', Key=f"{self.username}_passwords.json", Body=json.dumps(encrypted_passwords))
 s3.put_object(Bucket='your-bucket-name', Key=f"{self.username}_credentials.json", Body=json.dumps(credentials))
 
-users = json.loads(obj['Body'].read().decode('utf-8'))
 encrypted_passwords = json.loads(obj['Body'].read().decode('utf-8'))
 ```
 
 4. **Integration Points**:
    - Integrated S3 operations for loading and saving user passwords and credentials in the `PasswordManagerWidget` class.
    - Updated the `user_exists` function to retrieve user credentials from an S3 file instead of a local file.
+```
+def user_exists(username, password):
+    try:
+        obj = s3.get_object(Bucket='your-bucket-name', Key="users.json")
+        users = json.loads(obj['Body'].read().decode('utf-8'))
+        return users.get(username) == password
+    except Exception as e:
+        print(f"Error checking user: {e}")
+        return False
+```
 
 5. **Error Handling**:
    - Implemented error handling for S3 operations, including handling exceptions when loading or saving user passwords and credentials.
