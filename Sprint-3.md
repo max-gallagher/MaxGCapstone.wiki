@@ -1,0 +1,16 @@
+## Deliverable Statement:
+
+After last sprint where I implemented multiple useful tools that are needed for proper functionality of the project my goals for this sprint are to add some handy (but not necessarily required) QOL of features, such as dark mode, improved password customization, and a password security checker. Alongside these quality of life features I plan to add an important security feature being multifactor authentication.
+
+### Objectives
+
+* Customizable password configs
+
+* Dark Mode
+
+* Password Strength Analysis
+
+* Multi-Factor Authentication
+   * Figure out some cool python libraries to test with
+
+* Work on improving on some already implemented features
