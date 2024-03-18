@@ -9,9 +9,9 @@ The User Creation function in the Password Manager application allows for the cr
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/c1209d5b-555e-452b-b8c2-07cb7b4471c9)
 
-# Once you click that you will be asked to type a username and a new password
+* Once you click that you will be asked to type a username and a new password
 
-# This will now add these two to the users file in the S3 Bucket
+* This will now add these two to the users file in the S3 Bucket
 
 ## Function Code
 ```python
