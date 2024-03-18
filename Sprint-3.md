@@ -4,7 +4,7 @@ After last sprint where I implemented multiple useful tools that are needed for 
 
 ### Objectives
 
-* Customizable password configs
+* Improve GUI Visuals
 
 * Dark Mode
 
