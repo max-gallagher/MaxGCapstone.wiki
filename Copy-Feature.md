@@ -9,7 +9,7 @@ The implementation of the "Copy Password" function involves the following steps:
 2. **Extraction**: The password text is extracted from the selected password entry.
 3. **Copying**: The extracted password text is copied to the system clipboard.
 
-## Code Snippet
+## Function Code
 ```python
 def copy_password_to_clipboard(self, item):
     # Copy password to clipboard.
