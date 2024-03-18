@@ -1,7 +1,7 @@
 # Copy Password Function
 
 ## Overview
-The "Copy Password" function in the Password Manager application allows users to easily copy passwords to the clipboard for convenient usage. This function enhances user experience by providing a quick way to access and use passwords without manually typing them.
+The "Copy Password" function in the Password Manager application allows users to easily copy passwords to the clipboard for convenient usage. This function improves user accessibility by providing a quick way to access and use passwords without manually typing them.
 
 ## Implementation Details
 The implementation of the "Copy Password" function involves the following steps:
