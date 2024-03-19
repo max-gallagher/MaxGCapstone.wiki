@@ -14,3 +14,13 @@ After last sprint where I implemented multiple useful tools that are needed for 
    * Figure out some cool python libraries to test with
 
 * Work on improving on some already implemented features
+
+### Documentation
+
+[[ GUI Improvements ]]
+
+[[ Password Strength Test ]]
+
+[[ MFA Implementation ]]
+
+[[ Dark Mode/Other smaller QOL improvements ]]
