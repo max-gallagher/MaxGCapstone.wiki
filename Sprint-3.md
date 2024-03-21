@@ -4,16 +4,16 @@ After last sprint where I implemented multiple useful tools that are needed for 
 
 ### Objectives
 
-* - [ ] Improve GUI Visuals
+* - [x] Improve GUI Visuals
 
-* - [ ] Custom Password Implementatoin
+* - [x] Custom Password Implementatoin
 
 * - [ ] Password Strength Analysis
 
 * - [ ] Multi-Factor Authentication
    * Figure out some cool python libraries to test with
 
-* - [ ] Work on improving on some already implemented features: User Creation, Sorting, Hide/Show
+* - [x] Work on improving on some already implemented features: User Creation, Sorting, Hide/Show
 
 ### Documentation
 
