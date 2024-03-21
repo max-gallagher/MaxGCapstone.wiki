@@ -6,14 +6,14 @@ After last sprint where I implemented multiple useful tools that are needed for 
 
 * Improve GUI Visuals
 
-* Dark Mode
+* Custom Password Implementatoin
 
 * Password Strength Analysis
 
 * Multi-Factor Authentication
    * Figure out some cool python libraries to test with
 
-* Work on improving on some already implemented features
+* Work on improving on some already implemented features: User Creation, Sorting, Hide/Show
 
 ### Documentation
 
