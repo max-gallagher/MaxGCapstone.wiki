@@ -4,13 +4,13 @@ The goals for this sprint are to add necessary features for a successful and eas
 
 ## Objectives
 
-* Implement a quick way to copy and paste passwords from the program 
+* -[x] Implement a quick way to copy and paste passwords from the program 
 
-* Make a way to delete passwords
+* -[x] Make a way to delete passwords
 
-* Make it possible to create users from the GUI and for it to properly sync to the users file in AWS
+* -[x] Make it possible to create users from the GUI and for it to properly sync to the users file in AWS
 
-* Create multiple methods of sorting passwords ( Sort by name, date created, and website name)
+* -[x] Create multiple methods of sorting passwords ( Sort by name, date created, and website name)
 
 
 ## Documentation
