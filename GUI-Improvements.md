@@ -1,5 +1,7 @@
 ## Updated Login GUI
 
+The main changes that were made on the login page where ones to improve visuals when it comes to clarity and all around making it more pleasant to look at. This was done by improving font size, adding a title banner, and adding color to buttons.
+
 ```python
 class PasswordManager(QMainWindow):
     # Main window for the Password Manager application.
