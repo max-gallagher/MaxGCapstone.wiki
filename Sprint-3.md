@@ -21,8 +21,8 @@ After last sprint where I implemented multiple useful tools that are needed for 
 
 [[ Custom Password Implementation ]]
 
-[[ Password Strength Test ]]
-
 [[ MFA Implementation ]]
+
+[[ Password Strength Test ]]
 
 [[ Dark Mode/Other smaller QOL improvements ]]
