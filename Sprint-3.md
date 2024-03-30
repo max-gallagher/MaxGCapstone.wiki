@@ -19,6 +19,8 @@ After last sprint where I implemented multiple useful tools that are needed for 
 
 [[ GUI Improvements ]]
 
+[[ Custom Password Implementation ]]
+
 [[ Password Strength Test ]]
 
 [[ MFA Implementation ]]
