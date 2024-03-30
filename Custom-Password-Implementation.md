@@ -1,8 +1,8 @@
-# Custom Password Implementation in Password Manager Application
+# Custom Password Implementation in Password Manager Application (accessibility feature)
 
 ## Overview
 
-In the Password Manager application, a custom password feature has been implemented to allow users to specify their own passwords when generating new password entries. This feature enhances flexibility and usability by giving users control over the passwords they use for various accounts and websites.
+In the Password Manager application, a custom password feature has been implemented to allow users to specify their own passwords when generating new password entries. This feature allows for increased flexibility and accessibility by giving users control over the passwords they use for various accounts and websites.
 
 ## Implementation Details
 
