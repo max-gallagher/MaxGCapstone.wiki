@@ -24,3 +24,11 @@ After last sprint where I implemented multiple useful tools that are needed for 
 [[ MFA Implementation ]]
 
 [[ Dark Mode/Other smaller QOL improvements ]]
+
+### References
+
+https://doc.qt.io/qtforpython-6/overviews/stylesheet-examples.html
+
+https://docs.python.org/3/library/smtplib.html
+
+https://docs.python.org/3/library/email.mime.html
