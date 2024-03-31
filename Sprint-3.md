@@ -10,7 +10,7 @@ After last sprint where I implemented multiple useful tools that are needed for 
 
 * - [ ] Password Strength Analysis
 
-* - [ ] Multi-Factor Authentication
+* - [x] Multi-Factor Authentication
    * Figure out some cool python libraries to test with
 
 * - [x] Work on improving on some already implemented features: User Creation, Sorting, Hide/Show
@@ -22,7 +22,5 @@ After last sprint where I implemented multiple useful tools that are needed for 
 [[ Custom Password Implementation ]]
 
 [[ MFA Implementation ]]
-
-[[ Password Strength Test ]]
 
 [[ Dark Mode/Other smaller QOL improvements ]]
