@@ -7,7 +7,7 @@ This being the final sprint means it is time for me to try and wrap everything u
 
 * [ ] Set-up IAM Users
 
-* [ ] Bug Fix
+* [x] Bug Fix
 
 * [ ] Instructional Document
 
