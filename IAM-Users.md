@@ -28,6 +28,11 @@
 
 ![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/94ae6018-66b3-4a4d-be6f-b69845c8bb0a)
 
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/4c3ebfaf-665e-451a-86c7-d7e7f8ff39cf)
+
+![image](https://github.com/max-gallagher/MaxGCapstone/assets/70865313/7cf1626b-6fa9-4862-bda3-0bb6fe9b5fc5)
+
+
 ```python
 # Initialize Boto3 client for Amazon S3 IAM User
 s3 = boto3.client(
