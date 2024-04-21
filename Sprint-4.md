@@ -5,11 +5,11 @@ This being the final sprint means it is time for me to try and wrap everything u
 
 ### Objectives
 
-* [ ] Set-up IAM Users
+* [x] Set-up IAM Users
 
 * [x] Bug Fix
 
-* [ ] Instructional Document
+* [x] Instructional Document
 
 * [ ] Prepare Presentation
 
