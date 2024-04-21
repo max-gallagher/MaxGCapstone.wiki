@@ -11,7 +11,7 @@ This being the final sprint means it is time for me to try and wrap everything u
 
 * [x] Instructional Document
 
-* [ ] Prepare Presentation
+* [x] Finalize Code
 
 ### Documentation
 
