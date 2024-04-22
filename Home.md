@@ -55,23 +55,41 @@ This project would consist of me making/designing a password manager application
 
 ## References
 
-https://aws.amazon.com/rds/
+"AES Encryption & Decryption in Python: Implementation, Modes & Key Management." *Onboardbase - Secret Infrastructure for Distributed Teams*, onboardbase.com/blog/aes-encryption-decryption/. Accessed 22 Apr. 2024.
 
-https://pythonbasics.org/tkinter/#:~:text=Tkinter%20is%20a%20graphical%20user,Windows%20and%20Mac%20OS%20X.
+Awati, Rahul, et al. "What Is the Advanced Encryption Standard (AES)?: Definition from TechTarget." *Security*, TechTarget, 20 Feb. 2024, www.techtarget.com/searchsecurity/definition/Advanced-Encryption-Standard#:~:text=The%20Advanced%20Encryption%20Standard%20(AES)%20is%20a%20symmetric%20block%20cipher,cybersecurity%20and%20electronic%20data%20protection.
 
-https://realpython.com/python-gui-tkinter/
+"Datetime - Basic Date and Time Types." *Python Documentation*, docs.python.org/3/library/datetime.html. Accessed 22 Apr. 2024.
 
-https://build-system.fman.io/pyqt5-tutorial
+"Email.Mime: Creating Email and Mime Objects from Scratch." *Python Documentation*, docs.python.org/3/library/email.mime.html. Accessed 22 Apr. 2024.
 
-https://www.pythonguis.com/pyqt5-tutorial/
+Fitzpatrick, Martin. "Creating Searchable Dashboards in Pyqt5 Guis, Widget Filters and Text Prediction." *Python GUIs*, Python GUIs, 2 Nov. 2023, www.pythonguis.com/tutorials/widget-search-bar/.
 
-https://www.techtarget.com/searchsecurity/definition/Advanced-Encryption-Standard#:~:text=The%20Advanced%20Encryption%20Standard%20(AES)%20is%20a%20symmetric%20block%20cipher,cybersecurity%20and%20electronic%20data%20protection.
+*Hosting Python Scripts on AWS- EC2*, www.kipi.bi/post/hosting-python-scripts-on-aws-ec2. Accessed 22 Apr. 2024.
 
-https://medium.com/coinmonks/very-basic-intro-to-aes-256-cipher-a60104847776#:~:text=AES%20stands%20for%20%E2%80%9CAdvanced%20Encryption,holder%20can%20decrypt%20the%20message.
+*IAM Examples Using SDK for Python (BOTO3) - AWS SDK Code Examples*, docs.aws.amazon.com/code-library/latest/ug/python_3_iam_code_examples.html. Accessed 22 Apr. 2024.
 
-https://onboardbase.com/blog/aes-encryption-decryption/
+"IAM#." *IAM - Boto3 1.34.88 Documentation*, boto3.amazonaws.com/v1/documentation/api/latest/reference/services/iam.html. Accessed 22 Apr. 2024.
 
-https://cryptobook.nakov.com/symmetric-key-ciphers/aes-encrypt-decrypt-examples
+*Managed SQL Database - Amazon Relational Database Service (RDS) - AWS*, aws.amazon.com/rds/. Accessed 22 Apr. 2024.
 
-https://www.kipi.bi/post/hosting-python-scripts-on-aws-ec2
+"Practical Cryptography for Developers." *AES Encrypt / Decrypt - Examples*, cryptobook.nakov.com/symmetric-key-ciphers/aes-encrypt-decrypt-examples. Accessed 22 Apr. 2024.
+
+"PyQt5 Tutorial 2024: Create a GUI with Python and Qt." *2024: Create a GUI with Python and Qt*, build-system.fman.io/pyqt5-tutorial. Accessed 22 Apr. 2024.
+
+"Python GUI Programming with Tkinter." *Real Python*, Real Python, 30 Jan. 2023, realpython.com/python-gui-tkinter/.
+
+"Qt Style Sheets Examples#." *Qt Style Sheets Examples - Qt for Python*, doc.qt.io/qtforpython-6/overviews/stylesheet-examples.html. Accessed 22 Apr. 2024.
+
+"Random - Generate Pseudo-Random Numbers." *Python Documentation*, docs.python.org/3/library/random.html. Accessed 22 Apr. 2024.
+
+"SMTPLIB - SMTP Protocol Client." *Python Documentation*, docs.python.org/3/library/smtplib.html. Accessed 22 Apr. 2024.
+
+thatnicholascoderthatnicholascoder                      18122 gold badges22 silver badges99 bronze badges, et al. "How Can I Send Email from Python with 2 Factor Authentication?" *Stack Overflow*, 1 June 1966, stackoverflow.com/questions/63803904/how-can-i-send-email-from-python-with-2-factor-authentication.
+
+"Tkinter (GUI Programming)." *Tkinter (GUI Programming) - Python Tutorial*, pythonbasics.org/tkinter/#:~:text=Tkinter%20is%20a%20graphical%20user,Windows%20and%20Mac%20OS%20X. Accessed 22 Apr. 2024.
+
+Wagner, Lane. "(Very) Basic Intro to AES-256 Cipher." *Medium*, Coinmonks, 6 Aug. 2022, medium.com/coinmonks/very-basic-intro-to-aes-256-cipher-a60104847776#:~:text=AES%20stands%20for%20%E2%80%9CAdvanced%20Encryption,holder%20can%20decrypt%20the%20message.
+
+"Welcome to Pyca/Cryptography." *Welcome to Pyca/Cryptography - Cryptography 43.0.0.Dev1 Documentation*, cryptography.io/en/latest/. Accessed 22 Apr. 2024.
 
