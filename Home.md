@@ -30,6 +30,8 @@ This project would consist of me making/designing a password manager application
 
 - Easy to understand GUI
 
+## Documentation
+
 ### Semester 1
 
 [[Topic Decomposition]]
