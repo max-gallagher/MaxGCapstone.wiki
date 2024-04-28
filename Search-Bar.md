@@ -1,4 +1,6 @@
 
+## Code
+
 ```python
         # Add search input field
         self.search_entry = QLineEdit()
