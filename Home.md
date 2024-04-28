@@ -1,6 +1,6 @@
 # Cyber Security and Computer Networking Capstone: 
 
-## Cloud-Based Password Manager with Advanced Security Features
+# MaxGuard (Cloud-Based Password Manager with a focus on security and accessibility)
 
 
 
