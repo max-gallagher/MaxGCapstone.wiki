@@ -22,13 +22,19 @@ This project would consist of me making/designing a password manager application
 
 - Password Management from GUI
 
-- Password Reset Reminders
-
 - Cloud Integration (For account sync)
 
 - Two Factor Authentication
 
 - Easy to understand GUI
+
+## Project Outcomes
+
+- Developed a password management application with strong encryption capabilities.
+- Implemented features for password generation, storage, and retrieval.
+- AWS Integration for reliable and secure cloud storage
+- Implemented important security features such as email based MFA and AES encryption
+- Conducted thorough testing to ensure the security and reliability of the application.
 
 ## Documentation
 
