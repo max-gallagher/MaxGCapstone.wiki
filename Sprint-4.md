@@ -19,8 +19,6 @@ This being the final sprint means it is time for me to try and wrap everything u
 
 [[ Instructional Document ]]
 
-[[ Presentation Prep ]]
-
 [[ Search Bar ]]
 
 [[ Clipboard Clearing ]]
