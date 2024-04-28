@@ -1,5 +1,12 @@
+## Description
 
-## Code
+I updated my password manager widget in order to contain search bar used for sorting. This was done by using a query that was based on what was typed in the search bar in order to filter passwords based on website and username.
+
+## Libraries used
+
+* PyQT5
+
+## Functions needed for the search bar
 
 ```python
         # Add search input field
